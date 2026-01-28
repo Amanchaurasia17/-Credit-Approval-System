@@ -152,9 +152,6 @@ OK
 - ✅ Business logic tests: 9 tests (Credit scoring, EMI calculation)
 - ✅ API endpoint tests: 13 tests (All 5 endpoints + edge cases)
 
-### Manual API Testing
-
-See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for complete testing examples or [API_TESTS.md](API_TESTS.md) for curl commands.
 
 **Quick test (PowerShell):**
 ```powershell
@@ -283,16 +280,6 @@ docker-compose exec db psql -U credit_user -d credit_db
 
 ---
 
-## 📚 Documentation
-
-| File | Description |
-|------|-------------|
-| [README.md](README.md) | This file - Project overview |
-| [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) | Complete deployment & testing guide for evaluators |
-| [TEST_RESULTS.md](TEST_RESULTS.md) | Detailed test results with all endpoint validations |
-| [API_TESTS.md](API_TESTS.md) | API testing examples with curl commands |
-| [COMPLIANCE_CHECKLIST.md](COMPLIANCE_CHECKLIST.md) | Assignment requirements verification |
-| [QUICKSTART.md](QUICKSTART.md) | Quick start guide |
 
 ---
 
@@ -338,7 +325,7 @@ docker-compose exec db psql -U credit_user -d credit_db
 ✅ **Dockerization:** Complete - Application + Database + Dependencies  
 ✅ **Single Command Deployment:** `docker-compose up -d` ✓  
 
-See [COMPLIANCE_CHECKLIST.md](COMPLIANCE_CHECKLIST.md) for detailed verification.
+
 
 ---
 
@@ -357,11 +344,3 @@ This project is for internship assessment purposes.
 
 ---
 
-## 👥 Contact
-
-For questions or issues during evaluation, please check:
-1. [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) - Complete deployment instructions
-2. [COMPLIANCE_CHECKLIST.md](COMPLIANCE_CHECKLIST.md) - Requirements verification
-3. Logs: `docker-compose logs -f`
-
-**Project Status:** ✅ Production-Ready | ✅ All Tests Passing | ✅ Fully Documented
